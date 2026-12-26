@@ -1,6 +1,3 @@
-# SmartTraderAI V1.0.0 — standalone build for GitHub's web editor.
-# Copy this ENTIRE file into .github/workflows/main.yml.
-# Builds the embedded, tested source in runner.temp only; does not alter repository files.
 name: SmartTraderAI V1 Android APK
 on:
   push:
